@@ -267,7 +267,7 @@ def render_text(d: Digest) -> str:
 
 def send_email(subject: str, html_body: str, text_body: str) -> None:
     host = os.environ["SMTP_HOST"]
-    port = int(os.environ.get("SMTP_PORT", "587"))
+    port = int(os.environ.get("SMTP_PORT") or "587")  # unset secrets arrive as ""
     user = os.environ["SMTP_USERNAME"]
     password = os.environ["SMTP_PASSWORD"]
     sender = os.environ.get("SMTP_FROM") or user
