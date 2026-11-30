@@ -1,0 +1,28 @@
+# News / advisory RSS & Atom feeds included in the daily digest.
+# Add or remove entries freely; a feed that fails to load is skipped and noted in the email.
+feeds:
+  - name: CISA Cybersecurity Advisories
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  - name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+  - name: The Hacker News
+    url: https://feeds.feedburner.com/TheHackersNews
+  - name: Krebs on Security
+    url: https://krebsonsecurity.com/feed/
+  - name: SANS Internet Storm Center
+    url: https://isc.sans.edu/rssfeed_full.xml
+  - name: SecurityWeek
+    url: https://www.securityweek.com/feed/
+  - name: Dark Reading
+    url: https://www.darkreading.com/rss.xml
+  - name: Schneier on Security
+    url: https://www.schneier.com/feed/atom/
+
+# CVE settings
+cve:
+  # Lookback window for "new" items (CVEs, KEV additions, news). Matches the daily schedule.
+  lookback_hours: 24
+  # CVEs at or above this CVSS score get a full entry; everything below is listed compactly.
+  detail_min_cvss: 7.0
+  # Set to true to drop unscored / below-threshold CVEs from the email entirely.
+  hide_below_threshold: false
