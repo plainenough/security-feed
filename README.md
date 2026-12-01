@@ -6,7 +6,7 @@ A daily security digest, emailed to a list of recipients. A GitHub Actions cron 
 - **New CVEs** from the NVD CVE API 2.0, sorted by severity. CVSS ≥ 7.0 get full entries and the rest go in a compact table.
 - **Security news** from the RSS/Atom feeds in [`feeds.yaml`](feeds.yaml)
 
-It runs daily at 11:00 UTC. You can also start it by hand from the Actions tab.
+It runs daily at 11:17 UTC. You can also start it by hand from the Actions tab.
 
 ## Setup
 

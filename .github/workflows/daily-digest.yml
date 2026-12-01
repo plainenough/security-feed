@@ -2,8 +2,9 @@ name: Daily security digest
 
 on:
   schedule:
-    # 11:00 UTC daily (6 AM US Eastern / 7 AM during DST). GitHub cron can run a few minutes late.
-    - cron: "0 11 * * *"
+    # 11:17 UTC daily (~6 AM US Eastern). Off the top of the hour: GitHub drops/delays
+    # scheduled runs under load, and :00 is the busiest minute.
+    - cron: "17 11 * * *"
   workflow_dispatch:
     inputs:
       hours:
